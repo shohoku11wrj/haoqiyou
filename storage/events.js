@@ -2780,7 +2780,7 @@ window.LOCAL_EVENTS_DATA = [
     "title": "Saturday A Ride - 11/28 - Final LKHC - Mt. Ham",
     "description": "Saturday A Ride - 11/28 - Final LKHC - Mt. Ham\nNov 26\nWritten by\nAlto Velo\nThe last LKHC of the year, and the biggest one… Mt. Hamilton!\nEasy roll to the base, race Hamilton to Lick Observatory (the\nLKHC segment\n) as hard as you want, pause, then drop down the backside for lunch at The Junction and climb back over the top on the way home. (It’s also 100% fine to bail at the top of Mt. Hamilton… and skip the junction, but I’ll probably be going the entire way because… burgers?)\nPace:\nHamilton is race pace / your own pace. Everything else is Z2\nRegroups & stops\n:\n- mi 5: Base of Hamilton (Alum Rock Ave & Mt. Hamilton Rd). Mentally Prep for the LKHC segment.\n- mi 23: Lick Observatory summit (water, restrooms, vending).\n- mi 40: The Junction (snack stop, water, restrooms)\n- mi 56: Lick Observatory (water top-up), then straight home. Grant Ranch Park (~mi 66) has water and restrooms if anyone needs it.\nPace\n: endurance (~2.5-3.5 w/kg) on the flats and rollers. LKHC pace on Mt. Hamilton\nBail-out option:\nAt the first summit, descend the way we came to the start (~46 mi round trip).\nSafety:\n- It's cold up top! The summit is ~4,200 ft and 10–15°F colder than the valley. Bring a vest or jacket, full-finger gloves and a rear light.\n- Hamilton's descents are twisty with gravel in the corners, and there'll be holiday traffic coming up. Ride single file and control your speed.\n- Water is scarce on the backside. Bring two bottles and food in case The Junction is closed.\nRoute:\nhttps://www.strava.com/routes/3560810906880782642\nSummary:\n79.4 mi / 9,264 ft -\nBerryessa Community Center > ▲Mt. Hamilton (LKHC) > Lick Observatory > ▼San Antonio Valley > The Junction > ▲Lick Observatory > ▼Mt. Hamilton > Berryessa Community Center\nStart Location:\nBerryessa Community Center, 3050 Berryessa Rd, San José (free parking, ~1 mi from Berryessa BART)\nTime:\nMeet 9:00 AM, roll 9:10 AM. At the base ~9:35, LKHC start at 10:00. Back around 3:00–3:30 PM.\nWeather:\nLooking good, cloudy and around 50–68°F with only a 10% chance of rain. Cold up top. Rain arrives Sunday.\nRide etiquette:\nhttps://www.altovelo.org/ride-rules\nNon-members\n: please complete the waiver once a year:\nhttps://www.bikereg.com/alto-velo-guest-waiver",
     "route_url": "https://www.strava.com/routes/3560810906880782642",
-    "route_map_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/C3O7MWOK2OAP437243JLU22FETPYRD7TJYEMCAUJ2XUZXIFI7D7IZ5U5PTMZVUPOTZEE47NS6LQVB74YDM4JRSFCSTRQHM2D6CNFSVI=",
+    "route_map_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/4MMQRPEPZOR4Z2TUBLUUXBWKZVPCGQ4RN4TS2YSLEPYE3MD5NKVAW2AYD7WUVENXO76MFJMIGXO4UTDRR43YLPJUHC4OKHH5YIBJEBQ=",
     "route_polyline": "gffcFvtufVo@~A{JqD}JiTne@uQsFib@_EuN~fAop@eB_Ol@}NmAcHtIsFwWyOpCuGdDaB~AgF`RkNrJ_g@a@sKpQqTg@{@cHjC}AoH`ByFb@sP_@sDqBsBf@}GcBaDbEuEwGuJsC{Ob@{DyCmLxB{^~DiFbB}G|E|@xBoH|B}@jDbB`EeCdAgJbCQ|AaDlBd@tD}GvEA~GkLnFyChBwFrDw@d@wJvCsDMgTlAyH|F{DfDhDz@uEfDc@fDmXhAcBG}GbC[zA{LrB}BlEK[{D`D}NdCmC~Bj@AgM~FuGaBiDjDsLxM{OtI}Ul[aYpJgMj@{DiD_^|FqJxGqWjE}BtCiK`FoAdEeLrFwQsFuJvFqCk@cCnBiFUaDnCJvArE`Cu@tAiD|BHq@gF`D[RaLlCgE|ClEjAs@WqHkCeCJqFmFPiAaGaCYs@iDjC}KlA~CvAGl@uGjCoAVyD|C{AaDeb@xAo@H_DbFqIfM}FnDgMrFkG]kBaDk@yRxMz@uGbEoCTmEwE}@s@{IwFvAeCgHsGfCfAbEwBjBwI{@ZjCuAjBgK}E?lCwBgCsFt@yDiGiDfDuBY}ApFqGmEdBiFAuEkCgHyBItBsBdA`D`H~C`AzCvAsAwFgHqBwJWyFdBkIsC}E~G`@xAiBfDhIhEc@hDqDsEoCImErAyByDeEjE_CqFa@{@`GwD?_DtBtFkI{AwAL}DwB}@aEt@t@mCkAqCaGc@~BaGGwE~BxAjBa@eHsDmB|@lCeCyBiD@eCtLgAzIvAjF}GoFmAuMhBoHoClAqM}AoHh@yHkSkc@l@wCaDyFvAqTy@oCuC}@JiKiJoA]sGmEuBtBiDaGd@hBsAc@wCdFcLaEwEvC}@e@aB~@iB}DI}H}EmDNbEkBxD|@b@wF~CmBoAaEkG]h@sB~Cu@PyHyEeAEgHiDeCSkBnEaIpByOpCeCq@qKnInCqKsUsCK`BoClJnC{B}@oDgHLwC}D{IcDaBSaIsBS_CnHsH?wH_DiEmSpDiK[cB}HjBeGgAhCaIzDaBXaIbD_IWkPv@yC}QyDvCN~FiFm@{K`KaWo@eV~F}GlGic@aBqX~GoVjDuC|AwGfE_FWgAuEJTmGcGwCxD{FV_KjDwC|AcWnImE|SwTzG{MnE}@zBoC]yH|D{NqB}IfCoO`G}PlLuQfL}e@lCqTfIkNfA{T|DqUtMyQ~@iMnFgM_CuG^mMzKwa@e@sFuDeCsIHsRfH_^?kR|GeZpA{KyAmErBm]Ns~@xd@qTbUeF}BmHoQug@Hg`@tSkZfV_K?w]uG`C_BGfD|YlE~J?jZgVf`@uStg@IlHnQdF|BpTcUr~@yd@l]OlEsBzKxAdZqAxMyFpb@c@jTqHzG?dEbDN|GqJ`YcAzSdC|FuF~Ms@lLaNtR}DpUgAzTgIjNmCpTkIp^qBtGwKjPaG|PgCnOpB|I}DzN\\xH{BnCoE|@{GzM}SvToIlE}AbWkDvCW~JyDzFbGvCUlGtEKVfAgE~E}AvGkDtC_HnV`BpXmGhc@_G|Gn@dVaK`Wl@zK_GhFwCa@rA~AhOjBw@xCVjPcD~HY`I{D`BiC`IdGfA|HkBZbBqDhKhElSvH~CrH?~BoHrBRR`IbD`B|DzIMvCnDfHzB|@mJoCaBnCrCJpKrUoIoCp@pKqCdCqBxOoE`IRjBhDdCDfHxEdAQxH_Dt@i@rBjG\\nA`E_DlBc@vFyD}@cEjBlDO|H|E|DH_AhBd@`BwC|@`EvEeFbLb@vCiBrA`Ge@uBhDlEtB\\rGhJnAKhKtC|@x@nCwApT`DxFm@vCjSjc@i@xH|AnHmApMnHnCtMiBnFlAkF|G{IwAuLfAAdCxBhDmCdClB}@dHrDkB`@_CyAFvE_C`G`Gb@jApCu@lC`Eu@vB|@M|DzAvAuFjI~CuBvD?z@aGpF`@kE~BxDdEsAxBHlErEnCiDpDiEb@gDiIyAhB_Ha@rC|EeBjIVxFpBvJvFfHwArAaA{CaH_DeAaDuBrBxBHfCtGDfFeBhFpGlE|AqFtBXhDgDxDhGrFu@vBfC?mCfK|EtAkB[kCvIz@vBkBgAcErGgCdCfHvFwAr@zIvE|@UlEcEnC{@tGxRyMdEhByFxHoDfMgM|FcFpII~CyAn@`Ddb@}CzAWxDkCnAm@tGwAFmA_DkC|Kr@hD`CXhA`GlFQKpFjCdCVpHkAr@}CmEmCfES`LaDZp@fF}BIuAhDaCt@wAsEoCKT`DoBhFj@bCwFpCrFtJsFvQeEdLaFnAuChKkE|ByGpW}FpJnCvb@cKjNm[`YuI|UyMzOkDrL`BhD_GtG@fM_Ck@eClCaD|NZzDmEJsB|B{AzLcCZF|GiAbBgDlXgDb@{@tEgDiD}FzDmAxHLfTwCrDe@tIsDxAiBvFoFxC_HjLwE@uD|GmBe@}A`DcCPeAfJaEdCkDcB}B|@yBnH}E}@cB|G_EhFyBz^xClLc@zDrCzOvGtJcEtEbB`Dg@|GpBrB^rDc@rPaBxF|AnHbHkCf@z@qQpT`@rKsJ~f@aRjN_BfFeD`BqCtGvWxOuIrFlAbHm@|NdB~N_gAnp@~DtNfFla@ee@tSzIlSzHzB|D~EfBs@qC}E",
     "is_active": true,
     "event_picture_urls": [],
@@ -2829,9 +2829,9 @@ window.LOCAL_EVENTS_DATA = [
     "elevation_gain_meters": 1704.0,
     "organizer": "Richard Red",
     "title": "Saturday A Ride 12/5 - Coyote Point",
-    "description": "Saturday A Ride 12/5 - Coyote Point\nDec 4\nWritten by\nAlto Velo\nHello team, let’s go spectate some CX at Coyote Point, maybe\nRoute:\nhttps://www.strava.com/routes/3564119651511613320\n- 74mi / 6,600ft\nStart: Summit Bicycles, Palo Alto. Meet 9:00 AM, Roll 9:10 AM\nRide Etiquette:\nhttps://www.altovelo.org/ride-rules\nRide Leader: Richard Red\nAlto Velo\nNext\nNext\nSunday A Ride - 12/6 - Kings Mtn, Pescadero, Alpine",
+    "description": "Saturday A Ride 12/5 - Coyote Point\nDec 4\nWritten by\nAlto Velo\nHello team, let’s go spectate some CX at Coyote Point, maybe\nRoute:\nhttps://www.strava.com/routes/3564119651511613320\n- 74mi / 6,600ft\nStart: Summit Bicycles, Palo Alto. Meet 9:00 AM, Roll 9:10 AM\nRide Etiquette:\nhttps://www.altovelo.org/ride-rules\nRide Leader: Richard Red\nAlto Velo\nPrevious\nPrevious\nA Ride Sunday 12/20 - Coast Loop\nNext\nNext\nSunday A Ride - 12/6 - Kings Mtn, Pescadero, Alpine",
     "route_url": "https://www.strava.com/routes/3564119651511613320",
-    "route_map_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/XGV62U3R4IW2VOWIRETR4VGKSSSPA7MQN2MGVBSOH4KYWEYITSQKXU4CU6T73WV6SXY7SHG7XTUT6MPZAGWJA3OVZFSASSCWJRXJBAQ=",
+    "route_map_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/DTDC32RAGPRXODSBNXJ7Y7DYR4PE2WT2R2EXWCOYIIFK36XG7JT743MRF3Q5CHOOUU2NM44KSL5DWF3KNNFLGGZW3KG3RBZSER3XADY=",
     "route_polyline": "y{lcFjjohVaMmJiM|U`sArdAzWHtUpTxVc^xO`KxAnElKN|IlCfKvJh_AxMpMbIeAjUsHz[u@dOv@vJ`JpM~TnFdBlEq@nH{D~@mN~QW|IdHxObArGbLvLvRzKfCfMz_@lq@}I|NcB`SaIvQlAdXcArFg_@zWoJdQoEv]}LrM_`@zYcVd`@_FbBD~CnC`DvQhDwCaIfDoHvLgFzGj@nAcB_@rDwL~J@zF|F|D~EqCbD`BlAuEdDtB`NmBz@zFjH|BzBfK{BvJaFfAzBxH|OsKnC}J|Kw@lHhKrD|@xHYzDgF^hKiBpO}PpNiChF}@zKmKgAc]`ByJsBsHnJHhMnAtC~CYbHmLjDIzB{Bjf@nFpMoFxF?l@kG`Am@vGbGdKkBtAsInAu@`LfH`FsBvC{K|Am@hEzDvF_DvD~@lB|EUnLnMrL}A_DEkE{Dm@mCcElCsF^uGoHiBu@aDyBfAqBcBvJ}Ze@oF{@w@_EdGqDkFwBY}AmEWlJgBbBtBhBAlIkEvAeEkBm@rDsGj@oF}GoEd@uDeJgCiAOeCkG{D^hKiBpOgD`EoH`DaFlIc@nKiCxAwFkBw^`BcI{BiDvAsC~E|EaNcEu@wBfFaFQgB~EcEfAsEyM_B`@sCaBkDnEeC_H|B}GF}GeDmGqFj@uC|BuIu@aDxHiAPo@eCrEwHCqMwA`@eC|IkE}@cKjE`FxOjHnEvAxDcO}EwSgVyJc@yHdCsr@jq@qJjNsr@~j@uTlLoFDjAfJmd@x]lC|C_BbBfB`@nAtDcBc@u@|EgEbGiGdCwBfFgHjFOdAdCvAfNgDjIb@fHqAvCP~BnCvBsDlKeCwIwEoGiKLqNvAyE`BY[{FpMuJkCqV?kNnFuNzJyM|HwQgUmkAiU|Rm`AvgAwJbGaEpKk{@xzA}ShMoFv[oRpY{}C~jCa]td@w[~IsF`Lc@`RiBbGyUtLaIpT}FfFsCdLoNtGyH|Ls@rD^rIgDtE_VhTkR~Jk\\bG{BbDHdHgA|Bc[|LgFxFyAu@AkN`F_Il@yEwCqRiHuL{BsKaFeC_HkIsDb@cDzDsMaBoGt@cIeCyC}EmJmGiBFuEfFuFaB_BkJeIcRcz@k_ADaGcB_FyJaK_`@qn@xCiDgOgVyX{WxAkBwBsEkB}MyGgHuw@`aAeMzFSpFqDfFgEbB^vHlBrDR|JmHElHDjGzHf@xFuA|GgGxAWrG|BnQaHrAkBpGsFbByAxDZtNlFtIt@|EgA|b@mJ~My@vENpn@jDrIlLrFvu@xl@mF`MdI~XdLjPl@xDkCzRj@tGvHfMfJlGfF~@lEnFjAhIkA`Yxa@s^nGyOp_@i`@xp@ed@nPaRpCkNpJ|NtVuSta@yRdI_A~J}GfK`BpJoQ|]eO`@gKzBcDj\\cGjR_K~UiTnEmEgAeHr@iFxH}L`JoCtDiDjT{g@xUuLhBcGb@aRrFaLv[_J`]ud@rbDgpCzNyVfB{RbBkE|SiMj{@yzA`EqKvJcGl`AwgAhU}RrAsGL{NnHvAzEc@pCoC~LmZdcA{Zp@kBmMiHiFcGwNy`@g@mLbCco@cNuo@W}\\}Fey@{FqVoOsWzAoCdCOz@yKfLs[dAeVdF}W~EgHlAyMuBgRuKmNkFeOlB{Mq@sIiXgKk@_FcPcW_@sKgEoOqDuEtAiN~LcUxFjE",
     "is_active": true,
     "event_picture_urls": [],
@@ -2860,5 +2860,77 @@ window.LOCAL_EVENTS_DATA = [
     "is_active": true,
     "event_picture_urls": [],
     "source_url": "https://www.altovelo.org/a-ride/sunday-a-ride-126-kings-mtn-pescadero-alpine"
+  },
+  {
+    "_id": "webpage-2026-12-12-162f5565",
+    "source_type": "webpage",
+    "source_group_id": {
+      "$numberLong": "0"
+    },
+    "source_group_name": "altovelo-a-ride",
+    "event_time_utc": {
+      "$date": "2026-12-12T17:00:00.000Z"
+    },
+    "meet_up_location": "Summit Bicycles, Palo Alto",
+    "gps_coordinates": "37.42797, -122.14508",
+    "distance_meters": 129072.0,
+    "elevation_gain_meters": 1963.0,
+    "organizer": "Richard Red",
+    "title": "Saturday A Ride 12/12 - Pacifica",
+    "description": "Saturday A Ride 12/12 - Pacifica\nDec 10\nWritten by\nAlto Velo\nHello team, Saturday should be a nice clear day on the coast and it’s looking like we’ll also be enjoying a mild tailwind all the way down Hwy 1, so let’s go soak in some sunrays by the beach. We’ll get water at Devil’s Slide and make an efficient cafe stop in HMB but will otherwise keep it moving so that we can get home with plenty of time to layer up for our\nsuper special Christmas Lights ride\nafterwards (5pm from Summit) which includes a hot chocolate and warm cider stop midway 😋\nAlso, don’t forget to register for the\nAV Winter Banquet\n(next Saturday 12/19) where we’ll be raffling out prizes and serving State of Mind pizza! I for one have been missing the taste of our beloved Heat & Sweet ever since Egan ended so many moons ago. FYI I heard somewhere that the dress code this year is supposed to be a lot more formal than previous editions…\nRoute:\nhttps://www.strava.com/routes/3565924892167718460\n- 80mi / 6,400ft\nStart: Summit Bicycles, Palo Alto. Meet 9:00 AM, Roll 9:10 AM\nRide Etiquette:\nhttps://www.altovelo.org/ride-rules\nRide Leader: Richard Red\nAlto Velo\nPrevious\nPrevious\nSunday A Ride 12/13 - Blue Train\nNext\nNext\nA Ride Sunday 12/20 - Coast Loop",
+    "route_url": "https://www.strava.com/routes/3565924892167718460",
+    "route_map_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/4UAAAW2XTVJWIQWASYISIPRUZP4BWOLWNWSSLRXFCFRSXOU4OSKTXSHS4ST2SSHUAP3T2RIH3IVRLBL2HXBNGIX7JBVQCGAJHAKTZ7I=",
+    "route_polyline": "y}lcFvhohVaKyHiM|U`sArdAnVG`WbU_LnRyEtYgCpG{Sb\\oQtNeIda@{@jSaKfXw@fKaDPuBlClPvXxEpQ~Gp_An@nd@zK|j@aApn@h@fHvNx`@bSbP@tBcbAbZuC~CkIdVqCnC{Eb@uIcBVfOsArGiU|Rm`AvgAwJbGaEpKk{@xzA}ShMcBjEgBzR{NxVsbDfpCa]td@w[~IsF`Lc@`RiBbGyUtLaIpT}FfFsCdLoNtGyH|Ls@rD^rIgDtE_VhTkR~Jk\\bG{BbDa@fK}]dOqJnQgKaB_K|GeI~@ua@xRgVjSsJwO}CnO}MhOks@|f@q_@h`@oGxOoWzUsk@la@wQrRcAs@aBoLwAt@qDjEtCxE@lCqNxMmExAcOfV\\zBes@bs@~BxDiXp[}AtEie@bc@{DlGmNrG_mAbiAeVjNkN`PaSxOiJfMsTje@cK~J|EvL|JvExKx`@KtN~B|InE~AxFgBvJvF|HYrBtLvH~E|BzKg@bGgBzBkEb@y@tBhF|LjRyPtQfA|@hBzEuE~J`@fG|B`MzPj]pp@zEvE~HzB`O_ArGpAnl@tk@fDO|MoJtM~GfI_FxCXtDzRgBjR|AzWpCrBdP@lC|CvJtDjNc@zMnF|LaKbFb@|QoMhSeGzMvEtJkB~HnHdNyIfg@gErJtBha@hUzg@fJhTyAzNkIzs@gu@dk@ioA`s@ufAre@a~AjQ}^r@eC_CaDtO_g@jFaGdfAop@pcAscAhMwC`\\zB~Aa^hd@rDdj@gDpArBjV{FzvAwJdu@yAzuBod@`Dyg@tuAks@vHuAlHz@dPkGe@gHpBkGu@wCmP}KmPgDcA_F{HyC_KmJgHb@iFiKd@wAjBzBfGdAl@eAfCl@hAcBoBkULqIlDfD~AsGpBdApDaW_EiFtAoFkBqFwJSiTc_@wS{M_GwJ_C?EqDhSqKfKj@qD{KsSgVyGeC_LgMo@oJwDaIm@kGkKoM_Ve@aHjDmAuBeDb@aAkBmKtLjAeMcHFoEtEOwCaE_ApDeJe@iBoCc@o@uGyGv@y@~J{HoE{@eHjBoJrFcEgEqFvAaGi@sMfDsEbE}Pp@sMs@aBrByAjAkGmEm@_BsIaGfCpGuQcLcDlGiIrCu@n@sGrEaAZ_F{F{@qNlCgG{KxBiFr@cLqCwEuBeOcAi^gGuGgByHkCXf@{DeEuGjF_K|GoC}EsBkTzD{FgFuArB}AW_@{CxCiKhCl@]}G|G_DsN|@iH{FsQtGYs@`A}DxGkIlNaBrD`DvBsDtKgD_JuDoGiKLqNvAyE`BY[{FpMuJkCqV?kNnFuNzJyM|HwQgUmkAbRiBhMn@dJnK|B?~FuEbG_AtAuEfFaBtRkPp\\{G~Hz@hEpDzLcEtDoClIqPzG`@`OmEzLrKzEYbZqd@p]gW|LsMnEw]nJeQf_@{WbAsFmAeX`IwQbBaS|I}N{_@mq@gCgMwR{KcLwLcAsGeHyOV}IlN_RzD_Ap@oHeBmE_UoFaJqMw@wJt@eOrH{[dAkUeLqHeb@eHoCuB}@xA{F?eOiDgKwJ}ImCmKOyAoE{PaKwUb^uUqT{WIasAsdAhM}U`KxH",
+    "is_active": true,
+    "event_picture_urls": [],
+    "source_url": "https://www.altovelo.org/a-ride/ucw1rmibet5xd7z17a8rbn890nolu5"
+  },
+  {
+    "_id": "webpage-2026-12-13-1638d702",
+    "source_type": "webpage",
+    "source_group_id": {
+      "$numberLong": "0"
+    },
+    "source_group_name": "altovelo-a-ride",
+    "event_time_utc": {
+      "$date": "2026-12-13T16:00:00.000Z"
+    },
+    "meet_up_location": "Summit Bicycles, Palo Alto",
+    "gps_coordinates": "37.42797, -122.14508",
+    "distance_meters": 176960.0,
+    "elevation_gain_meters": 1617.0,
+    "organizer": "Yann",
+    "title": "Sunday A Ride 12/13 - Blue Train",
+    "description": "Sunday A Ride 12/13 - Blue Train\nDec 11\nWritten by\nAlto Velo\n**Note 8 am Start Time\nHello team, let’s head south this Sunday in search of warmer temperatures and some quality winter miles! We’re taking on the Blue Train Loop at a steady\nZone 2–3 pace\n, keeping things smooth on the front with an easy draft for anyone happy to sit in. A good day to bank some endurance miles, catch up with the crew, and let the train do a little of the work\nWe’re getting an\nearly start and aiming to be back by 3pm\n, so we’ll keep the stops efficient. We’ll top up bottles at\nCalero County Park on McKean Road before the Blue Train Loop\n, with one or two quick water stops at gas stations or coffee shops along the way as needed. Bring full bottles, plenty of snacks, and come enjoy a Sunday spin south with the team!\nRoute:\nhttps://www.strava.com/routes/3503603677658713214\n- 110mi / 5,300ft\nStart: Summit Bicycles, Palo Alto. Meet\n8:00 AM, Roll 8:10 AM\nRide Etiquette:\nhttps://www.altovelo.org/ride-rules\nRide Leader: Yann\nAlto Velo\nNext\nNext\nSaturday A Ride 12/12 - Pacifica",
+    "route_url": "https://www.strava.com/routes/3503603677658713214",
+    "route_map_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/MN66HP56S5EGB4B4JJ25EBHKRLGDR63CVXH5UFKZHLHE5CP5ERFZGGQSKIDTVBVW6HUXWP2LHEFDEVWQHGCVEGG6ZE7JMKILWULQWZA=",
+    "route_polyline": "ewlcFfnohV|CnCuOtSx}@`s@nVG`WbUd[yd@xCod@fDuU`e@ciAl~@}j@tsAwbAh~BycDxHiGbl@az@YqCjh@{s@vLuEhl@fF~k@uCvp@?zAcP_FeC~FW|BiHoDeQjHqIrBSsAqs@zcAIJyv@bXi@dRwHAil@~uEyAlEyA`RgV~Rma@th@ww@`Rqi@~Hql@fEyMxa@uj@rf@kaAtOyz@wLgJ~Hij@lFyHLeLbF{KbFsEjEcB|K?zC_HpAmMfD{Fq@eSxAsKyFEoAqAJaNcA{FtAuB}@uAZqCgCsEeA{R`@kBvEuBh@bJpCkLLsN_HoJsFiTjDkPv@kShFeOCgJhCkD{E_U{JxAkHiFqB}G}JqEqG`AmEoLpDuBfJ_SfL_d@rBo[`F}PUaIcJmXg@}iAnGaXxHqBdYua@b@{UeCcGHuBxUy]bMwL_B_FtBlEjRwOhH_KxB_Lt@{o@jCaWt@eAlGfCnGgL~T{tAj_@enAjXcWeBuP{A}oBnAoHjKwQbEmZlDqK~JuNzIkGfr@gHf[mSpT@xCcDfF_RjO_M`^QvQmClE_HzBwOlJgVnT{PlJkBlReJnXpDny@mShAmXmFka@XqRtFwLfAkIbMwXqC_KEmLeImGmA{Df@kD`O{JpX{KjD_k@lJ{Ki@mJlCsI]wExItCbIuXlLaBnSg]fAeHvGkEzEqJ`S_MpIj@xIoDbNhBfGsHvDuMbElArTmXh@xMxAlEnNnQrRrFtFiApKjBpXyCrOiKdDZbIcIzLqq@tb@nMjTl@pY}Kpg@ih@tOqEqCiP@mU|@sa@lBcGnC}a@y@sIhHaGlRcaA{BuKYuL}JaGr^ykB`Z]h~BbNlFtp@Yr}@hAvr@qQ|DiGnF}FGaHlHuQfm@we@PE|h@aGXkAdCW|`@mA|Lb@nRoA|BcHrDcGl@yJeEsi@qGoOiHeH_AmLbDqg@hh@s]~LcQzTtJ~d@xEjKiAtS_Rxt@TpPmUfp@qA|NeN~QiEhAiPaBiDlAyKlS}OvCkH~SkQ~GmJpIaGrKmLrGcMtNmRzAiJfDeKc@gQvGwCpDe@xDcOjJaG|QqRjSaJdQ_GlC{GzM{DhDuLtBsUnKsKeAcNeO_CmGu@qOwDmEq~@lSoXqDm_@lNaRtNiKpW{BvOmE~GwQlCa^PkO~LgF~QyCbDqTAg[lSgr@fH{IjG}JtNoDpKcElZkKvQoAnHzA|oBxArQkW`UwKp[gSvr@_UztAoGfLoHqCSnAt@eAlGfCnGgLpRkkAqRjkAoGfLoHqCwDx[u@jj@aDnOom@tm@}w@hnA`BdC|@fNuGxZf@bgAf@tFhHvQ\\lHiFlQmAfXoLdf@iHhPkFzD~EjNpGaA|JpEpB|GhIxFzGkC~A|@|DbTiCjDBfJiFdOw@jSkDjPrFhT~GnJMrNqCjLi@cJwEtBa@jBdAzRfCrE[pC|@tAuAtBbAzFK`NnApAxFDyArKr@dSiDzFqAlM{C~G}K?kEbBcFrEcFzKMdLmFxH_Ihj@|KrKkNzv@ei@jeAka@pj@sDhM{Gth@_Upo@{e@xt@_Sla@iR|U}CdAmvCxAoAvGB`\\qSqMwPfCaImCmAyC}JCn@rOiA|K_QhGwWNWrw@{cAHrAps@sBRkHpInDdQsDjIwRg@DlUif@Oin@rBea@}EyMnDe_F`bHksA~bA}~@|j@ic@jdAgDrPwEpn@gZbe@uUqT{WIc}@or@|O_TmJiH",
+    "is_active": true,
+    "event_picture_urls": [],
+    "source_url": "https://www.altovelo.org/a-ride/sunday-a-ride-1213-blue-train"
+  },
+  {
+    "_id": "webpage-2026-12-20-1d1caeb4",
+    "source_type": "webpage",
+    "source_group_id": {
+      "$numberLong": "0"
+    },
+    "source_group_name": "altovelo-a-ride",
+    "event_time_utc": {
+      "$date": "2026-12-20T17:00:00.000Z"
+    },
+    "meet_up_location": "Summit Bicycles, Palo Alto",
+    "gps_coordinates": "37.42797, -122.14508",
+    "distance_meters": 94231.0,
+    "elevation_gain_meters": 1601.0,
+    "organizer": "Drew Mathews",
+    "title": "A Ride Sunday 12/20 - Coast Loop",
+    "description": "A Ride Sunday 12/20 - Coast Loop\nDec 10\nWritten by\nAlto Velo\nThis ride will take place 12/20 - it was originally posted for 12/13\nJoin for a sunny coast loop - OLH, 84, Stage, 1, Tunitas. Stop at Sky Londa and the Bike Hut for agua. Strict endurance pace on the flats. Endurance / tempo on the climbs, or DIY efforts / intervals but you might be waiting a bit at the top, or loop back to ride the rest of the climb with the group. Regroup at Sky Londa after OLH, at Skyline after Tunitas. Let’s get some more base miles in.\nRoute:\nhttps://www.strava.com/routes/3565947996510086720\n- 58 miles, 5200 ft\nStart: Summit Bicycles, Palo Alto. Meet 9:00 AM, Roll 9:10 AM\nRide Etiquette:\nhttps://www.altovelo.org/ride-rules\nRide Leader: Drew Mathews\nAlto Velo\nPrevious\nPrevious\nSaturday A Ride 12/12 - Pacifica\nNext\nNext\nSaturday A Ride 12/5 - Coyote Point",
+    "route_url": "https://www.strava.com/routes/3565947996510086720",
+    "route_map_url": "https://d3o5xota0a1fcr.cloudfront.net/v6/maps/R4BF5DYYD4YTPQ5L7HYQWVSMI56F2REX5CUCUPL3BB7EKGDLSNH6IMIQVXGIKYPCMU7WYQ53DBOGFEHRBSICCEL27ANKEQ63QVXUFTQ=",
+    "route_polyline": "_{lcFdkohVvGpFuOtSx}@`s@zWHtUpTxVc^xO`KxAnElKN|IlCfKvJh_AxMpMbIeAjUsHz[u@dOv@vJ`JpM~TnFdBlEq@nH{D~@mN~QW|IdHxObArGbLvLvRzKfDjPz^hn@}I|NcB`SaIvQlAdXcArFg_@zWoJdQoEv]}LrMq]fWsYdd@}Dv@@nCrCpDvQhDwCaIfDoHvLgFzGj@nAcB_@rDwL~J@zF|F|D~EqCbD`BlAuEdDtB`NmBz@zFjH|BzBfK{BvJaFfAzBxH|OsKnC}JhKw@`IhKrD|@xHYzDgF^hKiBpO}PpNiChF}@zKmKgAc]`ByJsBqH`Iz@rRzD?bHmLjDIzB{B`JrBp_@hBhI}ExF?l@kG`Am@xIbGzI}BZgFpBoChCl@bF`GtG{BfE}LnGnDhH_DfEnEA|NjO`NvB?zKsKfDO`Mj@~IbLdP[hAxC{@hIj@hFzB`I`CrBdP}@dKuGlW_IzEbCjEyAfG~LjLiD`BsDlBi@|HzIbGPdFvQtI{FlKjItQ_ApOtBjEqAxFpH|G}B`NfOJ~CqCpFX|IiH`BeFtI@nQvEjJ?rDqPdHYfCxCvHcAlEqPt@uCrDpBxVfGpKzA~XvMfVrGjc@dBz^cL|o@mHfHaFdLgJ`GoBtYeQ|UkB`N_LnHaFvJg@v]{GvQtArRi@fb@mBzFwKbJ`Aj`@iMzj@`EnVnQbNbD`IoOhDkHtKiJzG_DPz@aDkDs@{JnHwLR]lArApAjA~J_R~CyQu@cPrKu]~JiLHmSsIaLdCcByR_EkKkZqRgDgHcSiRwHkNeL_I}O}RaB}IiEyFuHQgEvAsHs@oHeEkYuEkQuGyC}G_E}Bm@yFmHyCmGQoF_DuAgFmGQgRkNoEqHaMoHwF}Go@oJwDaIm@kGkKoM_Ve@aHjDmAuBeDb@aAkBmKtLjAeMcHFoEtEOwCaE_ApDeJe@iBoCc@o@uGyGv@y@~J{HoE{@eHjBoJrFcEgEqFvAaGi@sMfDsEbE}Pp@sMs@aBrByAjAkGmEm@_BsIaGfCpGuQcLcDlGiIrCu@n@sGrEaAZ_F{F{@mOdCkFsKxBiFr@cLqCwEuBeOcAi^gGuGgByHkCXf@{DeEuGjF_K|GoC}EsBkTzD{FgFuCrB}@sDhDcLxBfA]}GhHyC_Ov@aEaFyCYkPtGRsDvHiKlNaBrD`DvBsDlKeCwIwEuHeOr@uJvAyE`BY[{FpMuJ}BiTnFEtTmLrr@_k@pJkNtv@iu@zN}GRwd@fAcGrJgOuBk@tH`BhPwEzLrKxD?d[ke@p]gW|LsMnEw]nJeQb`@sYf@{DmAeX`IwQbBaS|I}N{_@mq@gCgMwR{KcLwLcAsGeHyOV}IlN_RzD_Ap@oHeBmE_UoFaJqMw@wJt@eOrH{[dAkUeLqHeb@eHoCuB}@xA{F?eOiDgKwJ}ImCmKOyAoE{PaKwUb^uUqT{WIc}@or@|O_TuHyF",
+    "is_active": true,
+    "event_picture_urls": [],
+    "source_url": "https://www.altovelo.org/a-ride/a-ride-sunday-1213-coast-loop"
   }
 ];
